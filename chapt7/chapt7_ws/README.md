@@ -19,7 +19,7 @@
 本项目开发平台信息如下：
 
 - 系统版本： Ubunt22.04
-- ROS 版本：ROS 2 Humble
+- ROS 版本：ROS 2 Jazzy
 
 ### 2.1安装
 

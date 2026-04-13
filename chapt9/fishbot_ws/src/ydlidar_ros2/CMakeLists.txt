@@ -1,5 +1,5 @@
 # Copyright(c) 2020 eaibot limited.
-cmake_minimum_required(VERSION 3.5)
+cmake_minimum_required(VERSION 3.10)
 project(ydlidar C CXX)
 
 ##################ros2#############################################
@@ -134,4 +134,3 @@ if(BUILD_TESTING)
 endif()
 
 ament_package()
-
